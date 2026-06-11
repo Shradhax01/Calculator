@@ -1,0 +1,93 @@
+
+        :root {
+            --bg: #f0f2f5;
+            --panel: #ffffff;
+            --accent: #4caf50;
+            --muted: #6b7280;
+        }
+
+        body {
+            background: var(--bg);
+            font-family: Inter, system-ui, Arial, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background: var(--panel);
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+            width: 360px;
+        }
+
+        
+
+        .input {
+            width: 100%;
+            box-sizing: border-box;
+            height: 56px;
+            font-size: 1.8rem;
+            padding: 10px 14px;
+            border-radius: 8px;
+            border: 1px solid #e6e9ee;
+            text-align: right;
+            background: linear-gradient(180deg, #fff, #fbfdff);
+        }
+
+        .row {
+            display: flex;
+            justify-content: space-between;
+            gap: 8px;
+        }
+
+        .button {
+            flex: 1;
+            padding: 14px 8px;
+            margin: 3px 0;
+            border-radius: 999px;
+            border: 0;
+            background: #f3f4f6;
+            color: #111827;
+            font-weight: 600;
+            font-size: 1.05rem;
+            cursor: pointer;
+            transition: transform .14s ease, box-shadow .14s ease, background .14s ease;
+            box-shadow: 0 4px 12px rgba(2, 6, 23, 0.04);
+        }
+        
+        .button.operator {
+            background: #e9d3b1;
+            color: #080808;
+        }
+
+        .button.equal {
+            background: rgb(72, 202, 242);
+            color: #ffffff;
+        }
+
+        .button:active {
+            transform: translateY(1px) scale(.99);
+        }
+
+        .button.pop {
+            animation: pop .22s ease;
+        }
+
+        @keyframes pop {
+            0% {
+                transform: scale(.92);
+            }
+
+            60% {
+                transform: scale(1.06);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+        }
+    
